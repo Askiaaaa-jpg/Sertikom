@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JelajahNusa - Temukan pengalaman perjalanan terbaik di Indonesia.">
+    <title>JelajahNusa | Travel Agency</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-light fixed-top navbar-jelajah">
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            <i class="bi bi-geo-alt-fill"></i>
+            Jelajah<span>Nusa</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#destinations">Destinations</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#packages">Packages</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+            <button class="btn btn-signin btn-booking">
+                Pesan Sekarang
+            </button>
+
+        </div>
+    </div>
+</nav>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-container">
+
+        <div class="hero-content">
+
+            <span class="hero-label">
+                <i class="bi bi-airplane-fill"></i>
+                Jelajahi keindahan Indonesia
+            </span>
+
+            <h1>
+                Petualangan Baru<br>
+                <span>Dimulai di Sini.</span>
+            </h1>
+
+            <p>
+                Temukan destinasi menakjubkan, nikmati perjalanan
+                yang berkesan, dan ciptakan cerita indah bersama JelajahNusa.
+            </p>
+
+            <div class="hero-features">
+
+                <div>
+                    <i class="bi bi-shield-check"></i>
+                    <span>Perjalanan Aman</span>
+                </div>
+
+                <div>
+                    <i class="bi bi-headset"></i>
+                    <span>Layanan 24/7</span>
+                </div>
+
+                <div>
+                    <i class="bi bi-star"></i>
+                    <span>Harga Terbaik</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SEARCH BOX -->
+
+        <form class="search-box" id="destinationSearch">
+
+            <div class="search-field">
+
+                <i class="bi bi-geo-alt"></i>
+
+                <div>
+                    <label for="destinationQuery">Mau ke mana?</label>
+
+                    <input
+                        type="text"
+                        id="destinationQuery"
+                        placeholder="Cari destinasi..."
+                    >
+                </div>
+
+            </div>
+
+            <div class="search-divider"></div>
+
+            <div class="search-field">
+
+                <i class="bi bi-calendar3"></i>
+
+                <div>
+                    <label for="searchDate">Tanggal perjalanan</label>
+
+                    <input
+                        type="date"
+                        id="searchDate"
+                    >
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-search">
+                <i class="bi bi-search"></i>
+                Cari Destinasi
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DESTINATIONS ================= -->
+
+<section class="section destinations-section" id="destinations">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">DESTINASI POPULER</span>
+
+                <h2 class="section-title">
+                    Tempat Paling <span>Dicintai</span>
+                </h2>
+
+                <p class="section-description">
+                    Temukan tempat terbaik untuk perjalanan berikutnya.
+                </p>
+            </div>
+
+            <a href="#packages" class="view-link">
+                Lihat Paket <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="row g-4" id="destinationList">
+
+            <!-- BALI -->
+
+            <div class="col-12 col-sm-6 col-lg-3 destination-item"
+                data-search="bali pantai pulau dewata indonesia">
+
+                <div class="destination-card">
+
+                    <img
+                        src="assets/images/BALI - awesome waterfalls near UBUD.jpg"
+                        alt="Keindahan Bali"
+                    >
+
+                    <button class="favorite-btn" aria-label="Favoritkan Bali">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <div class="destination-info">
+
+                        <span><i class="bi bi-geo-alt-fill"></i> Bali, Indonesia</span>
+
+                        <h3>Bali</h3>
+
+                        <p>Pantai, budaya, dan pemandangan alam.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RAJA AMPAT -->
+
+            <div class="col-12 col-sm-6 col-lg-3 destination-item"
+                data-search="raja ampat papua laut snorkeling indonesia">
+
+                <div class="destination-card">
+
+                    <img
+                        src="assets/images/Raja Ampat, Papua, Indonesia.jpg"
+                        alt="Raja Ampat"
+                    >
+
+                    <button class="favorite-btn" aria-label="Favoritkan Raja Ampat">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <div class="destination-info">
+
+                        <span><i class="bi bi-geo-alt-fill"></i> Papua Barat Daya</span>
+
+                        <h3>Raja Ampat</h3>
+
+                        <p>Surga bawah laut dan pulau tropis.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BROMO -->
+
+            <div class="col-12 col-sm-6 col-lg-3 destination-item"
+                data-search="bromo jawa timur gunung sunrise indonesia">
+
+                <div class="destination-card">
+
+                    <img
+                        src="assets/images/Mount Bromo Sunrise _ Java Volcano Adventure.jpg"
+                        alt="Gunung Bromo"
+                    >
+
+                    <button class="favorite-btn" aria-label="Favoritkan Bromo">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <div class="destination-info">
+
+                        <span><i class="bi bi-geo-alt-fill"></i> Jawa Timur</span>
+
+                        <h3>Bromo</h3>
+
+                        <p>Panorama gunung dan matahari terbit.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LABUAN BAJO -->
+
+            <div class="col-12 col-sm-6 col-lg-3 destination-item"
+                data-search="labuan bajo komodo flores indonesia">
+
+                <div class="destination-card">
+
+                    <img
+                        src="assets/images/Labuan Bajo, NTT, Indonesia.jpg"
+                        alt="Labuan Bajo"
+                    >
+
+                    <button class="favorite-btn" aria-label="Favoritkan Labuan Bajo">
+                        <i class="bi bi-heart"></i>
+                    </button>
+
+                    <div class="destination-info">
+
+                        <span><i class="bi bi-geo-alt-fill"></i> Nusa Tenggara Timur</span>
+
+                        <h3>Labuan Bajo</h3>
+
+                        <p>Island hopping dan pesona Pulau Komodo.</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="text-center mt-4 d-none" id="noDestination">
+            <p>Destinasi tidak ditemukan. Coba kata kunci lainnya.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="section about-section" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+
+                <span class="section-label">MENGAPA MEMILIH KAMI?</span>
+
+                <h2 class="section-title">
+                    Lebih dari Sekadar <span>Perjalanan.</span>
+                </h2>
+
+                <p class="section-description">
+                    Kami percaya bahwa setiap perjalanan memiliki cerita.
+                    JelajahNusa hadir untuk membantu perjalananmu menjadi
+                    lebih nyaman, aman, dan penuh pengalaman berkesan.
+                </p>
+
+                <a href="#packages" class="btn btn-primary-custom">
+                    Jelajahi Paket Kami
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+                <div class="about-statistics">
+
+                    <div>
+                        <h3>10K+</h3>
+                        <span>Traveler Bahagia</span>
+                    </div>
+
+                    <div>
+                        <h3>50+</h3>
+                        <span>Destinasi Wisata</span>
+                    </div>
+
+                    <div>
+                        <h3>150+</h3>
+                        <span>Mitra Perjalanan</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-7">
+
+                <div class="about-image">
+
+                    <img
+                        src="assets/images/Peta Indonesia.jpg"
+                        alt="Pemandangan alam Indonesia"
+                    >
+
+                    <div class="about-image-caption">
+
+                        <i class="bi bi-compass"></i>
+
+                        <div>
+                            <strong>Explore More</strong>
+                            <span>Ciptakan pengalaman terbaikmu.</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="benefit-grid">
+
+                    <div class="benefit-item">
+                        <i class="bi bi-wallet2"></i>
+                        <h4>Harga Terbaik</h4>
+                        <p>Harga perjalanan yang transparan.</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <i class="bi bi-people"></i>
+                        <h4>Tim Profesional</h4>
+                        <p>Didampingi pemandu berpengalaman.</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <i class="bi bi-headset"></i>
+                        <h4>Dukungan 24/7</h4>
+                        <p>Bantuan selama perjalanan.</p>
+                    </div>
+
+                    <div class="benefit-item">
+                        <i class="bi bi-heart"></i>
+                        <h4>Mudah Dipesan</h4>
+                        <p>Proses pemesanan sederhana.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<section class="section gallery-section" id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">GALERI PERJALANAN</span>
+
+                <h2 class="section-title">
+                    Momen Indah <span>Indonesia</span>
+                </h2>
+
+                <p class="section-description">
+                    Beberapa pemandangan dan pengalaman yang bisa kamu temukan.
+                </p>
+            </div>
+
+        </div>
+
+
+        <!-- GALLERY STRIP -->
+
+        <div class="gallery-strip">
+
+            <button class="gallery-item strip-item"
+                data-image="assets/images/GWK Bali.jpg"
+                data-caption="Keindahan Pulau Bali">
+
+                <img
+                    src="assets/images/GWK Bali.jpg"
+                    alt="Bali"
+                    loading="lazy"
+                >
+
+                <span>Bali</span>
+
+            </button>
+
+
+            <button class="gallery-item strip-item"
+                data-image="assets/images/Raja Ampat Indonesia 🇮🇩 _ The World’s Most Beautiful Island Paradise.jpg"
+                data-caption="Pesona Raja Ampat">
+
+                <img
+                    src="assets/images/Raja Ampat Indonesia 🇮🇩 _ The World’s Most Beautiful Island Paradise.jpg"
+                    alt="Raja Ampat"
+                    loading="lazy"
+                >
+
+                <span>Raja Ampat</span>
+
+            </button>
+
+
+            <button class="gallery-item strip-item"
+                data-image="assets/images/Sindoro sumbing.jpg"
+                data-caption="Petualangan Alam">
+
+                <img
+                    src="assets/images/Sindoro sumbing.jpg"
+                    alt="Pemandangan alam"
+                    loading="lazy"
+                >
+
+                <span>Adventure</span>
+
+            </button>
+
+
+            <button class="gallery-item strip-item"
+                data-image="assets/images/Jelajah Wisata Bima - Nikmati Keindahan Alam dan Budaya Menakjubkan di Bima, Nusa Tenggara Barat.jpg"
+                data-caption="Pantai Tropis">
+
+                <img
+                    src="assets/images/Jelajah Wisata Bima - Nikmati Keindahan Alam dan Budaya Menakjubkan di Bima, Nusa Tenggara Barat.jpg"
+                    alt="Pantai"
+                    loading="lazy"
+                >
+
+                <span>Beach</span>
+
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+
+        <div class="gallery-grid">
+
+            <button class="gallery-item grid-item big"
+                data-image="assets/images/Taman Hidup, Gunung Argopuro.jpg"
+                data-caption="Panorama Pegunungan">
+
+                <img
+                    src="assets/images/Taman Hidup, Gunung Argopuro.jpg"
+                    alt="Panorama pegunungan"
+                    loading="lazy"
+                >
+
+            </button>
+
+
+            <button class="gallery-item grid-item"
+                data-image="assets/images/Tentang Danau Toba.jpg"
+                data-caption="Danau dan Pegunungan">
+
+                <img
+                    src="assets/images/Tentang Danau Toba.jpg"
+                    alt="Danau"
+                    loading="lazy"
+                >
+
+            </button>
+
+
+            <button class="gallery-item grid-item"
+                data-image="assets/images/MOUNT IJEN HIKE INDONESIA – A Complete Guide.jpg"
+                data-caption="Pemandangan Gunung">
+
+                <img
+                    src="assets/images/MOUNT IJEN HIKE INDONESIA – A Complete Guide.jpg"
+                    alt="Gunung"
+                    loading="lazy"
+                >
+
+            </button>
+
+
+            <button class="gallery-item grid-item"
+                data-image="assets/images/Tanah Lot, Bali, Indonesia.jpg"
+                data-caption="Pantai Tropis">
+
+                <img
+                    src="assets/images/Tanah Lot, Bali, Indonesia.jpg"
+                    alt="Pantai tropis"
+                    loading="lazy"
+                >
+
+            </button>
+
+
+            <button class="gallery-item grid-item"
+                data-image="assets/images/Melasti Beach - Bali.jpg"
+                data-caption="Laut Biru">
+
+                <img
+                    src="assets/images/Melasti Beach - Bali.jpg"
+                    alt="Laut biru"
+                    loading="lazy"
+                >
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PACKAGES ================= -->
+
+<section class="section packages-section" id="packages">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">PENGALAMAN PILIHAN</span>
+
+                <h2 class="section-title">
+                    Paket <span>Wisata Favorit</span>
+                </h2>
+
+                <p class="section-description">
+                    Pilih perjalanan yang sesuai dengan keinginanmu.
+                </p>
+            </div>
+
+            <a href="#contact" class="view-link">
+                Butuh Bantuan? <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- PACKAGE BALI -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="package-card">
+
+                    <div class="package-image">
+
+                        <img
+                            src="assets/images/BALI - awesome waterfalls near UBUD.jpg"
+                            alt="Paket Bali"
+                            loading="lazy"
+                        >
+
+                        <span class="package-badge">Best Seller</span>
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <span class="package-category">BEACH & CULTURE</span>
+
+                        <h3>Bali Escape</h3>
+
+                        <p>
+                            Nikmati pantai, budaya, dan sunset yang indah.
+                        </p>
+
+                        <div class="package-meta">
+                            <span><i class="bi bi-clock"></i> 3 Hari 2 Malam</span>
+                            <span><i class="bi bi-people"></i> Private Trip</span>
+                        </div>
+
+                        <div class="package-price">
+                            <div>
+                                <small>Mulai dari</small>
+                                <strong>Rp2.450.000</strong>
+                            </div>
+
+                            <button class="btn btn-detail"
+                                data-package="bali">
+                                Detail
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PACKAGE BROMO -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="package-card">
+
+                    <div class="package-image">
+
+                        <img
+                            src="assets/images/Mount Bromo Sunrise _ Java Volcano Adventure.jpg"
+                            alt="Paket Bromo"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <span class="package-category">MOUNTAIN ADVENTURE</span>
+
+                        <h3>Bromo Sunrise Trip</h3>
+
+                        <p>
+                            Saksikan matahari terbit dan panorama Bromo.
+                        </p>
+
+                        <div class="package-meta">
+                            <span><i class="bi bi-clock"></i> 2 Hari 1 Malam</span>
+                            <span><i class="bi bi-people"></i> Group Trip</span>
+                        </div>
+
+                        <div class="package-price">
+                            <div>
+                                <small>Mulai dari</small>
+                                <strong>Rp1.350.000</strong>
+                            </div>
+
+                            <button class="btn btn-detail"
+                                data-package="bromo">
+                                Detail
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PACKAGE RAJA AMPAT -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="package-card">
+
+                    <div class="package-image">
+
+                        <img
+                            src="assets/images/Raja Ampat Indonesia 🇮🇩 _ The World’s Most Beautiful Island Paradise.jpg"
+                            alt="Paket Raja Ampat"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <span class="package-category">OCEAN ADVENTURE</span>
+
+                        <h3>Raja Ampat Discovery</h3>
+
+                        <p>
+                            Jelajahi pulau dan keindahan bawah laut.
+                        </p>
+
+                        <div class="package-meta">
+                            <span><i class="bi bi-clock"></i> 4 Hari 3 Malam</span>
+                            <span><i class="bi bi-people"></i> Private Trip</span>
+                        </div>
+
+                        <div class="package-price">
+                            <div>
+                                <small>Mulai dari</small>
+                                <strong>Rp5.750.000</strong>
+                            </div>
+
+                            <button class="btn btn-detail"
+                                data-package="raja">
+                                Detail
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PACKAGE LABUAN BAJO -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="package-card">
+
+                    <div class="package-image">
+
+                        <img
+                            src="assets/images/Labuan Bajo, NTT, Indonesia.jpg"
+                            alt="Paket Labuan Bajo"
+                            loading="lazy"
+                        >
+
+                    </div>
+
+                    <div class="package-body">
+
+                        <span class="package-category">ISLAND EXPLORER</span>
+
+                        <h3>Labuan Bajo Explorer</h3>
+
+                        <p>
+                            Nikmati island hopping dan Pulau Komodo.
+                        </p>
+
+                        <div class="package-meta">
+                            <span><i class="bi bi-clock"></i> 3 Hari 2 Malam</span>
+                            <span><i class="bi bi-people"></i> Group Trip</span>
+                        </div>
+
+                        <div class="package-price">
+                            <div>
+                                <small>Mulai dari</small>
+                                <strong>Rp3.950.000</strong>
+                            </div>
+
+                            <button class="btn btn-detail"
+                                data-package="labuan">
+                                Detail
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="section contact-section" id="contact">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+
+                <span class="section-label">HUBUNGI KAMI</span>
+
+                <h2 class="section-title">
+                    Mari Rencanakan <span>Perjalananmu.</span>
+                </h2>
+
+                <p class="section-description">
+                    Punya pertanyaan atau ingin merencanakan perjalanan?
+                    Hubungi tim JelajahNusa melalui informasi berikut.
+                </p>
+
+
+                <div class="contact-info">
+
+                    <div>
+                        <i class="bi bi-geo-alt"></i>
+                        <div>
+                            <strong>Alamat</strong>
+                            <span>Jl. Poras No. 7, Bogor</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <strong>Telepon</strong>
+                            <span>(0251) 8376 224</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <i class="bi bi-envelope"></i>
+                        <div>
+                            <strong>Email</strong>
+                            <span>hello@jelajahnusa.id</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <i class="bi bi-instagram"></i>
+                        <div>
+                            <strong>Instagram</strong>
+                            <span>@jelajahnusa</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-7">
+
+                <form class="contact-form" id="contactForm">
+
+                    <h3>Kirim Pesan</h3>
+
+                    <p>
+                        Isi formulir berikut untuk menghubungi kami.
+                    </p>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <label for="contactName" class="form-label">
+                                Nama Lengkap
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="contactName"
+                                placeholder="Nama kamu"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <label for="contactEmail" class="form-label">
+                                Email
+                            </label>
+
+                            <input
+                                type="email"
+                                class="form-control"
+                                id="contactEmail"
+                                placeholder="email@example.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="col-12">
+
+                            <label for="contactSubject" class="form-label">
+                                Subjek
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="contactSubject"
+                                placeholder="Subjek pesan"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="col-12">
+
+                            <label for="contactMessage" class="form-label">
+                                Pesan
+                            </label>
+
+                            <textarea
+                                class="form-control"
+                                id="contactMessage"
+                                rows="5"
+                                placeholder="Tuliskan pesan kamu..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <div class="col-12">
+
+                            <button type="submit" class="btn btn-primary-custom">
+                                Kirim Pesan
+                                <i class="bi bi-send"></i>
+                            </button>
+
+                            <p id="contactFeedback" class="form-feedback"></p>
+
+                        </div>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row gy-4">
+
+            <div class="col-md-4">
+
+                <a href="#home" class="footer-brand">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    Jelajah<span>Nusa</span>
+                </a>
+
+                <p>
+                    Temukan cerita, jelajahi Indonesia, dan ciptakan
+                    pengalaman perjalanan yang berkesan.
+                </p>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <h5>Menu</h5>
+
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#about">About</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <h5>Ikuti Kami</h5>
+
+                <div class="social-links">
+                    <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+
+                    <a href="https://youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> JelajahNusa. All Rights Reserved.
+            </p>
+
+            <p>Privacy Policy | Terms of Service</p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- ================= PACKAGE DETAIL MODAL ================= -->
+
+<div class="modal fade" id="packageModal" tabindex="-1"
+    aria-labelledby="packageModalTitle" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="packageModalTitle">
+                    Detail Paket
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <img id="packageModalImage" class="modal-photo"
+                    src="" alt="Foto paket wisata">
+
+                <p id="packageModalDescription" class="mt-3"></p>
+
+                <h6>Fasilitas Paket:</h6>
+
+                <ul id="packageModalFeatures"></ul>
+
+                <p class="modal-price" id="packageModalPrice"></p>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button" class="btn btn-outline-secondary"
+                    data-bs-dismiss="modal">
+                    Tutup
+                </button>
+
+                <button type="button" class="btn btn-primary-custom"
+                    id="modalBookButton">
+                    Pesan Paket
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GALLERY MODAL ================= -->
+
+<div class="modal fade" id="galleryModal" tabindex="-1"
+    aria-labelledby="galleryModalTitle" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="galleryModalTitle">
+                    Galeri JelajahNusa
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+
+            </div>
+
+            <div class="modal-body text-center">
+
+                <img id="galleryModalImage"
+                    class="gallery-modal-photo"
+                    src="" alt="Foto perjalanan">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BOOKING MODAL ================= -->
+
+<div class="modal fade" id="bookingModal" tabindex="-1"
+    aria-labelledby="bookingModalTitle" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content booking-modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="bookingModalTitle">
+                    <i class="bi bi-airplane"></i>
+                    Pemesanan Paket Wisata
+                </h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+
+            </div>
+
+
+            <!-- FORM BOOKING -->
+
+            <div class="modal-body" id="bookingFormView">
+
+                <h3>Data Pemesan</h3>
+
+                <p class="text-muted">
+                    Lengkapi data berikut untuk memesan paket wisata.
+                </p>
+
+                <form id="bookingForm" novalidate>
+
+                    <div class="mb-3">
+
+                        <label for="bookingName" class="form-label">
+                            Nama Pemesan
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="bookingName"
+                            placeholder="Contoh: Budi Santoso"
+                            required
+                            minlength="3"
+                        >
+
+                        <div class="invalid-feedback">
+                            Masukkan nama minimal 3 karakter.
+                        </div>
+
+                    </div>
+
+
+                    <div class="mb-3">
+
+                        <label for="bookingPackage" class="form-label">
+                            Pilihan Paket
+                        </label>
+
+                        <select class="form-select"
+                            id="bookingPackage" required>
+
+                            <option value="">-- Pilih Paket --</option>
+
+                            <option value="bali">Bali Escape</option>
+
+                            <option value="bromo">Bromo Sunrise Trip</option>
+
+                            <option value="raja">Raja Ampat Discovery</option>
+
+                            <option value="labuan">Labuan Bajo Explorer</option>
+
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Silakan pilih paket wisata.
+                        </div>
+
+                    </div>
+
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <label for="bookingGuests" class="form-label">
+                                Jumlah Orang
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="bookingGuests"
+                                min="1"
+                                max="50"
+                                value="1"
+                                required
+                            >
+
+                            <div class="invalid-feedback">
+                                Jumlah peserta 1 sampai 50 orang.
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <label for="bookingDate" class="form-label">
+                                Tanggal Berangkat
+                            </label>
+
+                            <input
+                                type="date"
+                                class="form-control"
+                                id="bookingDate"
+                                required
+                            >
+
+                            <div class="invalid-feedback">
+                                Pilih tanggal keberangkatan.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <p id="bookingFeedback" class="form-feedback"></p>
+
+                    <button type="submit" class="btn btn-primary-custom w-100 mt-3">
+                        Pesan Sekarang
+                        <i class="bi bi-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- INVOICE -->
+
+            <div class="modal-body d-none" id="invoiceView">
+
+                <div class="invoice-header">
+
+                    <div>
+                        <span class="section-label">JELAJAHNUSA</span>
+                        <h3>Invoice Booking</h3>
+                        <p>Terima kasih, pesananmu sudah kami catat.</p>
+                    </div>
+
+                    <span class="invoice-status">
+                        <i class="bi bi-check-circle-fill"></i>
+                        Terkonfirmasi
+                    </span>
+
+                </div>
+
+
+                <div class="invoice-summary">
+
+                    Atas nama <strong id="invoiceName"></strong>
+                    sudah booking paket
+                    <strong id="invoicePackage"></strong>,
+                    berangkat tanggal
+                    <strong id="invoiceDate"></strong>.
+
+                </div>
+
+
+                <div class="invoice-row">
+                    <span>Durasi</span>
+                    <strong id="invoiceDuration"></strong>
+                </div>
+
+                <div class="invoice-row">
+                    <span>Jumlah Peserta</span>
+                    <strong id="invoiceGuests"></strong>
+                </div>
+
+                <div class="invoice-row">
+                    <span>Harga Per Orang</span>
+                    <strong id="invoicePrice"></strong>
+                </div>
+
+
+                <div class="invoice-total">
+                    <span>Total Bayar</span>
+                    <strong id="invoiceTotal"></strong>
+                </div>
+
+                <p class="invoice-note">
+                    *Invoice ini merupakan simulasi pemesanan dan bukan bukti pembayaran.
+                </p>
+
+
+                <button type="button"
+                    class="btn btn-outline-primary w-100 mt-3"
+                    id="bookingAgain">
+
+                    <i class="bi bi-arrow-repeat"></i>
+                    Booking Lagi
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BACK TO TOP ================= -->
+
+<button id="backToTop" class="back-to-top"
+    aria-label="Kembali ke atas">
+
+    <i class="bi bi-arrow-up"></i>
+
+</button>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
