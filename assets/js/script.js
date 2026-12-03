@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
             name: "Bali Escape",
             price: 2450000,
             duration: "3 Hari 2 Malam",
-            image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85",
+            image: "assets/images/BALI - awesome waterfalls near UBUD.jpg",
             description: "Nikmati pengalaman liburan di Bali dengan pantai yang indah, budaya lokal, dan panorama alam yang menakjubkan.",
             features: [
                 "Hotel dan sarapan",
@@ -28,7 +28,7 @@ document.addEventListener("DOMContentLoaded", function () {
             name: "Bromo Sunrise Trip",
             price: 1350000,
             duration: "2 Hari 1 Malam",
-            image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85",
+            image: "assets/images/Bromo Mountain 🌄🇮🇩.jpg",
             description: "Nikmati petualangan di Gunung Bromo dan saksikan pemandangan matahari terbit yang indah.",
             features: [
                 "Penginapan satu malam",
@@ -42,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
             name: "Raja Ampat Discovery",
             price: 5750000,
             duration: "4 Hari 3 Malam",
-            image: "https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=900&q=85",
+            image: "assets/images/Raja Ampat Indonesia 🇮🇩 _ The World’s Most Beautiful Island Paradise.jpg",
             description: "Jelajahi keindahan Raja Ampat, pulau-pulau tropis, dan pemandangan bawah laut yang menakjubkan.",
             features: [
                 "Penginapan tiga malam",
@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", function () {
             name: "Labuan Bajo Explorer",
             price: 3950000,
             duration: "3 Hari 2 Malam",
-            image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=85",
+            image: "assets/images/Labuan Bajo, NTT, Indonesia.jpg",
             description: "Nikmati petualangan island hopping dan panorama laut yang indah di Labuan Bajo.",
             features: [
                 "Penginapan dua malam",
