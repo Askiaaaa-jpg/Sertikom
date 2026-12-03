@@ -88,7 +88,11 @@ document.addEventListener("DOMContentLoaded", function () {
             maximumFractionDigits: 0
         }).format(number);
 
+
+        
     }
+
+    
 
 
     // =================================
@@ -758,6 +762,52 @@ document.addEventListener("DOMContentLoaded", function () {
         form.reset();
 
     });
+
+
+// VALIDASI NOMOR TELEPON
+const phoneInput = document.getElementById("phone");
+const phoneError = document.getElementById("phoneError");
+
+// Memeriksa input ketika pengguna mengetik
+phoneInput.addEventListener("input", function () {
+  const phoneValue = phoneInput.value;
+
+  if (phoneValue === "") {
+    phoneInput.classList.remove("is-valid", "is-invalid");
+    phoneError.textContent = "";
+  } 
+  else if (!/^[0-9]+$/.test(phoneValue)) {
+    phoneInput.classList.add("is-invalid");
+    phoneInput.classList.remove("is-valid");
+
+    phoneError.textContent =
+      "Nomor telepon hanya boleh berisi angka!";
+  } 
+  else {
+    phoneInput.classList.add("is-valid");
+    phoneInput.classList.remove("is-invalid");
+
+    phoneError.textContent = "";
+  }
+});
+
+// Mencegah form dikirim jika nomor tidak valid
+const contactForm = document.querySelector("#contactForm");
+
+contactForm.addEventListener("submit", function (event) {
+  if (!/^[0-9]+$/.test(phoneInput.value)) {
+    event.preventDefault();
+
+    phoneInput.classList.add("is-invalid");
+    phoneInput.classList.remove("is-valid");
+
+    phoneError.textContent =
+      "Masukkan nomor telepon yang benar, hanya angka!";
+      
+    phoneInput.focus();
+  }
+});
+
 
 
     // =================================
